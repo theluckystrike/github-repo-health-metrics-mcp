@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/github-repo-health-metrics-mcp",
+  "title": "GitHub Repo Health Metrics MCP",
+  "description": "Live public GitHub repository health, stars, forks, license, open issues, languages, and latest releases.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/theluckystrike/github-repo-health-metrics-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/github-repo-health-metrics-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://github-repo-health-metrics-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}

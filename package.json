@@ -1,0 +1,46 @@
+{
+  "name": "github-repo-health-metrics-mcp",
+  "version": "1.0.1",
+  "description": "Live public GitHub repository health metrics, stars, forks, license, open issues, languages, and latest releases over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/github-repo-health-metrics-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/github-repo-health-metrics-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/github-repo-health-metrics-mcp/",
+  "bin": {
+    "github-repo-health-metrics-mcp": "src/stdio.js"
+  },
+  "main": "src/stdio.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "github",
+    "open-source",
+    "repo-health",
+    "software-engineering",
+    "due-diligence",
+    "cloudflare-workers"
+  ]
+}
